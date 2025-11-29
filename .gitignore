@@ -8,3 +8,4 @@ reac2025q2.csv/
 *.csv
 *.pkl
 *.db
+.env
